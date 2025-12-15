@@ -1,0 +1,29 @@
+[0m09:56:02.454763 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280F6168640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280F83DADA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280F83DB010>]}
+
+
+============================== 09:56:02.470697 | 9c58e615-0fed-4ca2-8925-65c3d77bc47d ==============================
+[0m09:56:02.470697 [info ] [MainThread]: Running with dbt=1.10.11
+[0m09:56:02.470697 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\arhip\\.dbt', 'invocation_command': 'dbt init dbt_course', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m09:56:02.496684 [debug] [MainThread]: Starter project path: C:\Users\arhip\AppData\Local\uv\cache\archive-v0\zdIv2PZzLgFux-2z2vroq\lib\site-packages\dbt\include\starter_project
+[0m09:56:02.518891 [info ] [MainThread]: 
+Your new dbt project "dbt_course" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m09:56:02.526940 [info ] [MainThread]: Setting up your profile.
+[0m09:56:48.774740 [info ] [MainThread]: Profile dbt_course written to C:\Users\arhip\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m09:56:48.780335 [debug] [MainThread]: Command `dbt init` succeeded at 09:56:48.780335 after 46.46 seconds
+[0m09:56:48.783223 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280F6168640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280F83B2170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000280F83DAFE0>]}
+[0m09:56:48.786001 [debug] [MainThread]: Flushing usage events
+[0m09:56:49.959539 [debug] [MainThread]: An error was encountered while trying to flush usage events
