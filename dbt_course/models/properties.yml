@@ -1,0 +1,10 @@
+models:
+  - name: trip_stat_age
+    columns:
+      - name: age
+        data_tests:
+          - not_null
+          - unique
+      - name: avg_trips_daily
+        data_tests:
+          - not_null

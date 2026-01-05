@@ -1,0 +1,22 @@
+sources:
+  - name: scooters_raw
+    database: postgres
+    schema: scooters_raw
+    tables:
+      - name: trips
+        columns:
+          - name: user_id
+            data_tests:
+              - relationships:
+                  field: id
+                  to: ref('src_users')
+                  
+      - name: users
+        columns:
+          - name: id
+            data_tests: 
+              - unique
+              - not_null
+
+      - name: events
+    
